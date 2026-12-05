@@ -34,7 +34,7 @@ The project strictly follows the **BEM (Block Element Modifier)** methodology fo
 | **`.nav`** | Sticky top navigation bar | `.nav__container`, `.nav__menu`, `.nav__link`, `.nav__link--active`, `.nav__sep` |
 | **`.hero-banner`** | Full-width photo banner with identity | `.hero-banner__title-wrapper`, `.hero-banner__title`, `.hero-banner__subtitle` |
 | **`.section`** | Content sections | `.section__title`, `.section__paragraph` |
-| **`.skills`** | Grid layout for technical skills | `.skills__group`, `.skills__group-title`, `.skills__group-icon`, `.skills__group-icon--backend`, `.skills__tags`, `.skills__tag`, `.skills__tag--highlight` |
+| **`.skills`** | Grid layout for technical skills | `.skills__group`, `.skills__group-title`, `.skills__group-icon`, `.skills__group-icon--backend`, `.skills__tags`, `.skills__tag` |
 | **`.timeline`** | Work history list | `.timeline__item`, `.timeline__item-header`, `.timeline__company-group`, `.timeline__company`, `.timeline__role`, `.timeline__date`, `.timeline__list`, `.timeline__list-item` |
 | **`.education`** | Education card container | `.education__card`, `.education__icon`, `.education__content`, `.education__degree`, `.education__meta` |
 | **`.connect`** | Social / contact links | `.connect__links`, `.connect__btn`, `.connect__btn--primary`, `.connect__btn-icon`, `.connect__btn-icon--github` |
